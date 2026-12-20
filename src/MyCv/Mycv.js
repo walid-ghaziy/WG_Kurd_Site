@@ -201,6 +201,42 @@ const Mycv = () => {
 
         <div className="projects-container">
 
+
+          <div className="project-card">
+            <h3>Denge semele website</h3>
+            <p>
+              A full-stack application to manage tasks with authentication.
+            </p>
+            <p>
+              مالپەرێ فەرمی یێ کەنالێ دەنگێ سێمێلێ
+            </p>
+            <p>
+
+              <strong>Tech:</strong> React, Node.js, MySQL
+            </p>
+            <a
+              href="https://denge-semele.vercel.app"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              GitHub
+            </a>{" "}
+            |{" "}
+            <a
+              href="https://github.com/walid-ghaziy"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              Live Demo
+            </a>
+
+                <img src={pr1} alt="" width={150} height={300}/>
+
+          </div>
+
+
+
+        
           <div className="project-card">
             <h3>WG Job</h3>
             <p>
