@@ -7,6 +7,8 @@ import p2 from './Screenshot 2025-12-30 231807.png'
 import p3 from './Screenshot 2025-12-30 231904.png'
 import p4 from './Screenshot 2025-12-30 232025.png'
 import p5 from './Screenshot 2025-12-30 232109.png'
+import T4 from './T4.png'
+import DS from './DS.png'
 import minu from './meni.jpg'
 
 import pr1 from './pr/admin.PNG'
@@ -199,7 +201,33 @@ const Mycv = () => {
       <section id="projects" className="section">
         <h2>Projects</h2>
         <div className="projects-container">
-          
+      <div className="project-card">
+            <h3>Menu Time 4 Chicen</h3>
+            <p>
+              A full-stack application to manage tasks with authentication.
+            </p>
+            <p>
+              مینویا فەرمی یێ خارنگەها تایم فور جێکن
+            </p>
+            <p>
+
+              <strong>Tech:</strong> React, Node.js, MySQL
+            </p>
+            <a
+
+
+              href="https://t4-five-livid.vercel.app/"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              Time For Chicen
+            </a>{" "}
+            |{" "}
+           
+
+   <img src={T4} alt="" width={150} height={300}/>
+
+          </div>    
 <div className="project-card">
             <h3>Denge semele website</h3>
             <p>
@@ -219,21 +247,12 @@ const Mycv = () => {
               target="_blank"
               rel="noopener noreferrer"
             >
-              GitHub
+              Denge Semele
             </a>{" "}
             |{" "}
-            <a
-              href="https://github.com/walid-ghaziy"
-              target="_blank"
-              rel="noopener noreferrer"
-            >
-              Live Demo
-            </a>
+           
 
-   <img src={pr10} alt="" width={150} height={300}/>
-
-
-                <img src={pr1} alt="" width={150} height={300}/>
+   <img src={DS} alt="" width={150} height={300}/>
 
           </div>
 
