@@ -1,7 +1,7 @@
 import profilePic from "./photo_2025-12-30_18-30-37.jpg"; // adjust path
 import './cvv.css'
 import video from './work.mp4'
-import movie from './movie.mp4'
+// import movie from './movie.mp4'
 import p1 from './Screenshot 2025-12-30 231725.png'
 import p2 from './Screenshot 2025-12-30 231807.png'
 import p3 from './Screenshot 2025-12-30 231904.png'
@@ -198,11 +198,9 @@ const Mycv = () => {
 
       <section id="projects" className="section">
         <h2>Projects</h2>
-
         <div className="projects-container">
-
-
-          <div className="project-card">
+          
+<div className="project-card">
             <h3>Denge semele website</h3>
             <p>
               A full-stack application to manage tasks with authentication.
@@ -215,6 +213,8 @@ const Mycv = () => {
               <strong>Tech:</strong> React, Node.js, MySQL
             </p>
             <a
+
+
               href="https://denge-semele.vercel.app"
               target="_blank"
               rel="noopener noreferrer"
@@ -230,13 +230,14 @@ const Mycv = () => {
               Live Demo
             </a>
 
+   <img src={pr10} alt="" width={150} height={300}/>
+
+
                 <img src={pr1} alt="" width={150} height={300}/>
 
           </div>
 
-
-
-        
+ 
           <div className="project-card">
             <h3>WG Job</h3>
             <p>
@@ -296,7 +297,7 @@ const Mycv = () => {
             >
               Live Demo
             </a><br /><br />
-   <video  height={200} style={{width:"100%",margin:"0px"}} src={movie} controls loop></video>
+   {/* <video  height={200} style={{width:"100%",margin:"0px"}} src={movie} controls loop></video> */}
 
           </div>
 

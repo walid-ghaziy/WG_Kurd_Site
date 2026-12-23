@@ -7,10 +7,10 @@ border: solid 0.5px rgba(255, 255, 255, 0.16);
 display: inline-block;
 position: relative;
 width:38%;
-min-height: 250px;
+max-height: 300px;
 border-radius: 10px;
 overflow: hidden;
-margin: 25px;
+margin: 20px;
 img{
     position: relative;
     width: 100%;
@@ -35,4 +35,25 @@ img{
   }
 
 }
+}
+
+#lessen{
+  position: relative;
+  width: 98%;
+  left: 1%;
+  padding: 5px;
+  overflow: hidden;
+  border-radius: 10px;
+  margin-bottom: 120px;
+  background-color: rgb(1, 2, 21);
+  img{
+    position: relative;
+    width: 80%;
+    left: 10%;
+  }
+  a{
+    color: white;
+    font-size: 20px;
+    cursor: pointer;
+  }
 }

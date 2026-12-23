@@ -22,12 +22,12 @@ if(numberenu % 2 == 0){
     return(<>
     <i id='optionmenu' className={open} onClick={displaymenuclick}></i>
   <div className={clas}  >
-      <br />
+      {/* <br />
       <ul className={clasul}>
        <li onClick={()=>{homee('/WG_Kurd_Site')}}>Home</li>
        <li>About</li>
        <li>Setting</li>
-     </ul>
+     </ul> */}
   </div>
 
     
@@ -42,8 +42,8 @@ if(numberenu % 2 == 0){
   <input type="serch" id='serch' placeholder='SERCH'/>
 </div><br /><br />
 <div id='div-heder-button'>
-<button>Home</button>
-<button onClick={()=>{
+<button onClick={()=>{homee('/WG_Kurd_Site')}}>Home</button>
+<button id="new" onClick={()=>{
     homee('WG_Kurd_Site/Cours')
 }}>My Cours</button>
 

@@ -31,22 +31,22 @@ const [clas,setclas]=useState('menunone')
 const [clasul,setclasul]=useState('mwnuul')
 const [open,setopen]=useState('gg-menu-boxed')
 const [numberenu,setnumberenu]=useState(1)
-function displaymenuclick(){
-setclas('menu')
-setnumberenu(numberenu+1)
-if(numberenu % 2 == 0){
-  setclas('dis')
-  setclasul('mwnuuldis')
-  setclas('menunone')
-}else{
-  setclasul('mwnuul')
-}
-}
+// function displaymenuclick(){
+// setclas('menu')
+// setnumberenu(numberenu+1)
+// if(numberenu % 2 == 0){
+//   setclas('dis')
+//   setclasul('mwnuuldis')
+//   setclas('menunone')
+// }else{
+//   setclasul('mwnuul')
+// }
+// }
 
   return (
 <div id='alll' >
 
-<i id='optionmenu' className={open} onClick={displaymenuclick}></i>
+{/* <i id='optionmenu' className={open} onClick={displaymenuclick}></i>
   <div className={clas}  >
       <br />
       <ul className={clasul}>
@@ -54,7 +54,7 @@ if(numberenu % 2 == 0){
        <li>About</li>
        <li>Setting</li>
      </ul>
-  </div>
+  </div> */}
 
     
 <Heder/>
