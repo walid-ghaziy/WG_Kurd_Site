@@ -1,8 +1,7 @@
 {
   "files": {
     "main.css": "/WG_Kurd_Site/static/css/main.bc34bf9e.css",
-    "main.js": "/WG_Kurd_Site/static/js/main.327bcbcd.js",
-    "static/media/movie.mp4": "/WG_Kurd_Site/static/media/movie.4b37e58805cb8a3e5238.mp4",
+    "main.js": "/WG_Kurd_Site/static/js/main.3a25f000.js",
     "static/media/work.mp4": "/WG_Kurd_Site/static/media/work.a3f5b961948c3f270804.mp4",
     "static/media/Screenshot 2025-12-30 231725.png": "/WG_Kurd_Site/static/media/Screenshot 2025-12-30 231725.1f0fa9edd0d787841378.png",
     "static/media/Screenshot 2024-02-01 193406.png": "/WG_Kurd_Site/static/media/Screenshot 2024-02-01 193406.85504ca6503337f2ff01.png",
@@ -55,10 +54,10 @@
     "static/media/IMG_0439.PNG": "/WG_Kurd_Site/static/media/IMG_0439.7d0d22c94460b9cfba74.PNG",
     "index.html": "/WG_Kurd_Site/index.html",
     "main.bc34bf9e.css.map": "/WG_Kurd_Site/static/css/main.bc34bf9e.css.map",
-    "main.327bcbcd.js.map": "/WG_Kurd_Site/static/js/main.327bcbcd.js.map"
+    "main.3a25f000.js.map": "/WG_Kurd_Site/static/js/main.3a25f000.js.map"
   },
   "entrypoints": [
     "static/css/main.bc34bf9e.css",
-    "static/js/main.327bcbcd.js"
+    "static/js/main.3a25f000.js"
   ]
 }
