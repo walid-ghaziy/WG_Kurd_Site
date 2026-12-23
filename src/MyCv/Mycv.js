@@ -7,10 +7,10 @@ import p2 from './Screenshot 2025-12-30 231807.png'
 import p3 from './Screenshot 2025-12-30 231904.png'
 import p4 from './Screenshot 2025-12-30 232025.png'
 import p5 from './Screenshot 2025-12-30 232109.png'
+
+import minu from './meni.jpg'
 import T4 from './T4.png'
 import DS from './DS.png'
-import minu from './meni.jpg'
-
 import pr1 from './pr/admin.PNG'
 import pr2 from './pr/login.PNG'
 import pr3 from './pr/singin.PNG'
@@ -225,7 +225,7 @@ const Mycv = () => {
             |{" "}
            
 
-   <img src={T4} alt="" width={150} height={300}/>
+   <img src={T4} alt="" width={300} height={200}/>
 
           </div>    
 <div className="project-card">
@@ -252,7 +252,7 @@ const Mycv = () => {
             |{" "}
            
 
-   <img src={DS} alt="" width={150} height={300}/>
+   <img src={DS} alt="" width={300} height={200}/>
 
           </div>
 
